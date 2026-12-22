@@ -1,0 +1,47 @@
+{
+  "purpose": "Visual test inputs only. Adapt this fixture to the actual schema. Do not import into the user's live data.",
+  "clock": "2026-12-15T13:27:00-05:00",
+  "timeZone": "America/New_York",
+  "name": "Alex",
+  "weekStartsOn": "Monday",
+  "captureDraft": "dentist tue 4pm\ngym every mon wed fri 7am\nbuy flowers",
+  "tuesdayPlan": [
+    {"id":"pages","title":"Morning pages","time":"07:30","minutes":30,"done":true},
+    {"id":"deep","title":"Deep work","time":"09:00","minutes":120,"done":true},
+    {"id":"team","title":"Team call","time":"11:30","minutes":45,"done":true},
+    {"id":"lunch","title":"Lunch with Sam","time":"13:00","minutes":60,"done":false},
+    {"id":"clean","title":"Pick up the dry cleaning","time":"16:30","done":false},
+    {"id":"walk","title":"Walk","time":"18:00","minutes":30,"repeats":"daily","done":false}
+  ],
+  "otherWeekItems": [
+    {"title":"Gym","days":["Mon","Wed","Fri"],"time":"07:00","minutes":60},
+    {"title":"Morning pages","days":["Mon","Wed","Thu","Fri","Sat","Sun"],"time":"07:30","minutes":30},
+    {"title":"Deep work","days":["Mon","Wed","Thu","Fri"],"time":"09:00","minutes":120},
+    {"title":"Dinner with friends","days":["Thu"],"time":"19:30","minutes":90},
+    {"title":"Dentist","days":["Fri"],"time":"15:00","minutes":60},
+    {"title":"Call Mom","days":["Sat"],"time":"10:00","minutes":30},
+    {"title":"Sunday reset","days":["Sun"],"time":"17:00","minutes":60}
+  ],
+  "topThree": [
+    {"title":"Finish the proposal","done":true},
+    {"title":"30 minute walk","done":false},
+    {"title":"Call the bank","done":false}
+  ],
+  "openList":["Buy groceries","Return library book","Order filters","Print photos"],
+  "water":{"glasses":5,"target":8},
+  "sleep":{"hoursOldestFirst":[7.1,7.8,8.5,6.6,8.1,9.0,7.5],"target":8},
+  "move":{"minuteEntries":[10,10],"target":30},
+  "reading":{"book":"Atomic Habits","pages":10,"target":20},
+  "habits":[
+    {"title":"Move for 30 minutes","done":true,"streak":1},
+    {"title":"Read before bed","done":false,"streak":5},
+    {"title":"Phone down by 10","done":false,"streak":4},
+    {"title":"Plan tomorrow","done":false,"streak":5}
+  ],
+  "yearPlan":{
+    "year":2027,"word":"Steady","line":"Small things, done every day.",
+    "ratings":{"Body":6,"Mind":7,"Work":8,"Money":6,"Love":8,"Family":7,"Fun":4,"Growth":7}
+  },
+  "history":{"year":2026,"logEveryDateFrom":"2026-11-09","through":"2026-12-15"},
+  "expected":{"planDone":3,"planTotal":6,"nextId":"clean","progressPercent":54,"sevenNightMean":7.8,"wheelMean":6.6,"lowest":"Fun","loggedDays":37,"daysUntilJanuary":17}
+}

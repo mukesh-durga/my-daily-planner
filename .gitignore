@@ -1,0 +1,8 @@
+node_modules
+build
+dist/assets
+test-results
+playwright-report
+.DS_Store
+*.sqlite*
+release/
